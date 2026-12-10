@@ -2,6 +2,9 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LASTMOD = "2026-07-12";
+const PAGE_LASTMOD = {
+  "https://utopicrx.com/smart-lock-rented-apartment": "2026-12-10",
+};
 
 const URLS = [
   "https://utopicrx.com/",
@@ -35,7 +38,7 @@ const URLS = [
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${URLS.map((loc) => `  <url><loc>${loc}</loc><lastmod>${LASTMOD}</lastmod><changefreq>weekly</changefreq><priority>${loc.endsWith("/") ? "1.0" : loc.includes("/products/utopic-r") && !loc.endsWith("/products") ? "0.9" : "0.8"}</priority></url>`).join("\n")}
+${URLS.map((loc) => `  <url><loc>${loc}</loc><lastmod>${PAGE_LASTMOD[loc] ?? LASTMOD}</lastmod><changefreq>weekly</changefreq><priority>${loc.endsWith("/") ? "1.0" : loc.includes("/products/utopic-r") && !loc.endsWith("/products") ? "0.9" : "0.8"}</priority></url>`).join("\n")}
 </urlset>
 `;
 
