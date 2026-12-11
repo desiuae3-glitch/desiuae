@@ -57,6 +57,21 @@
       "source": "/compare/desi-vs-philips",
       "destination": "/blog/smart-lock-buyers-guide-dubai-2026",
       "permanent": true
+    },
+    {
+      "source": "/compare/utopic-r-vs-nuki",
+      "destination": "/blog/smart-lock-buyers-guide-dubai-2026",
+      "permanent": true
+    },
+    {
+      "source": "/compare/utopic-r-vs-yale",
+      "destination": "/blog/smart-lock-buyers-guide-dubai-2026",
+      "permanent": true
+    },
+    {
+      "source": "/compare/utopic-r-vs-philips",
+      "destination": "/blog/smart-lock-buyers-guide-dubai-2026",
+      "permanent": true
     }
   ],
   "headers": [
