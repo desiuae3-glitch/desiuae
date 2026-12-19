@@ -34,6 +34,11 @@
       "permanent": true
     },
     {
+      "source": "/smart-lock-sharjah.html",
+      "destination": "/smart-lock-sharjah",
+      "permanent": true
+    },
+    {
       "source": "/products/utopic-rx.html",
       "destination": "/products/utopic-r",
       "permanent": true
