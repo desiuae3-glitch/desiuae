@@ -3,6 +3,10 @@ import { join } from "node:path";
 
 const LASTMOD = "2026-07-12";
 const PAGE_LASTMOD = {
+  "https://utopicrx.com/products": "2026-12-21",
+  "https://utopicrx.com/smartlock": "2026-12-21",
+  "https://utopicrx.com/retrofit-lock-uae": "2026-12-21",
+  "https://utopicrx.com/retrofit-lock-dubai": "2026-12-21",
   "https://utopicrx.com/smart-lock-installation-dubai": "2026-12-21",
   "https://utopicrx.com/smart-lock-rented-apartment": "2026-12-10",
 };
