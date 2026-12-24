@@ -769,6 +769,33 @@ const Home = () => {
           </div>
         </section>
 
+        {/* Semantic Content Network — cluster nav links all spoke pages to hub */}
+        <section className="bg-neutral-900 py-8 border-t border-neutral-800">
+          <div className="max-w-7xl mx-auto px-4">
+            <p className="text-xs font-bold text-neutral-500 uppercase tracking-widest mb-4">Explore Utopic R</p>
+            <div className="flex flex-wrap gap-2">
+              {[
+                { href: "/smart-lock-dubai", label: "📍 Smart lock Dubai" },
+                { href: "/smart-lock-sharjah", label: "📍 Smart lock Sharjah" },
+                { href: "/smart-lock-abu-dhabi", label: "📍 Smart lock Abu Dhabi" },
+                { href: "/smart-lock-under-1000-dubai", label: "💰 Smart lock under AED 1,000" },
+                { href: "/airbnb-smart-lock-dubai", label: "🏠 Airbnb smart lock Dubai" },
+                { href: "/faq", label: "❓ FAQ" },
+                { href: "/smart-locks", label: "🔒 Shop all locks" },
+                { href: "/blog", label: "📖 Smart lock guides" },
+              ].map(({ href, label }) => (
+                <a
+                  key={href}
+                  href={href}
+                  className="px-3 py-1.5 rounded-lg border border-neutral-700 text-neutral-400 text-xs font-medium hover:border-[#E60012] hover:text-white transition-colors"
+                >
+                  {label}
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* CTA */}
         <section className="bg-[#E60012] text-white">
           <div className="max-w-7xl mx-auto px-4 py-6 md:py-10 lg:py-14 grid md:grid-cols-3 gap-4 md:gap-6 lg:gap-8 items-center">
