@@ -507,8 +507,34 @@ const Home = () => {
           </div>
         </section>
 
-        {/* Testimonials Section */}
-        <section className="bg-white py-12 md:py-20 lg:py-28">
+                {/* Semantic Triples + Passage Optimization — #7 #8 SEO */}
+                <section className="bg-neutral-950 py-10 md:py-14 border-t border-neutral-800">
+                  <div className="max-w-4xl mx-auto px-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-5">
+                      <span className="text-xs font-bold text-white/60 uppercase tracking-widest">About Utopic R</span>
+                    </div>
+                    <h2 className="text-xl md:text-2xl font-black text-white mb-5">
+                      {t({ en: "Smart retrofit lock for Dubai & Sharjah homes", ar: "قفل ذكي للتركيب في دبي والشارقة" })}
+                    </h2>
+                    <div className="space-y-4 text-neutral-400 leading-relaxed text-base">
+                      <p>
+                        <strong className="text-white">Utopic R</strong> {t({ en: "is a no-drill retrofit smart lock that fits euro-profile cylinder doors for", ar: "هو قفل ذكي بدون حفر يناسب أبواب الأسطوانة الأوروبية لـ" })} <strong className="text-white">{t({ en: "Dubai and Sharjah apartment residents, Airbnb hosts, and homeowners", ar: "سكان شقق دبي والشارقة ومضيفي Airbnb وأصحاب المنازل" })}</strong> {t({ en: "who want keyless access without replacing their existing door or handle.", ar: "الذين يريدون الوصول بدون مفتاح دون استبدال بابهم أو مقبضهم." })}
+                      </p>
+                      <p>
+                        <strong className="text-white">Utopic R</strong> {t({ en: "installs in under 3 minutes on standard euro-profile cylinders — no drilling, no locksmith, no door modification — and unlocks via face recognition, fingerprint, PIN, or mobile app.", ar: "يُركَّب في أقل من 3 دقائق على أسطوانات الأوروبية القياسية — بدون حفر، بدون فني، بدون تعديل في الباب — ويُفتح بالتعرف على الوجه أو بصمة الإصبع أو الرمز السري أو تطبيق الجوال." })}
+                      </p>
+                      <p>
+                        <strong className="text-white">{t({ en: "Free installation", ar: "تركيب مجاني" })}</strong> {t({ en: "is available across Dubai and Sharjah. Utopic R is priced from", ar: "متاح في دبي والشارقة. سعر Utopic R يبدأ من" })} <strong className="text-white">AED 799</strong> {t({ en: "with cash-on-delivery available and a 2-year warranty.", ar: "مع توفر الدفع عند الاستلام وضمان سنتين." })}
+                      </p>
+                      <p>
+                        {t({ en: "Utopic R is manufactured by DESİ Türkiye and distributed in the UAE by Utopic R UAE — the only authorised retrofit smart lock dealer for Dubai and Sharjah.", ar: "يُصنَّع Utopic R من قِبَل DESİ Türkiye ويُوزَّع في الإمارات بواسطة Utopic R UAE — الموزع الوحيد المعتمد لأقفال التركيب الذكية في دبي والشارقة." })}
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                {/* Testimonials Section */}
+                <section className="bg-white py-12 md:py-20 lg:py-28">
           <div className="max-w-7xl mx-auto px-4">
             <div className="text-center max-w-2xl mx-auto mb-10 md:mb-16">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#E60012]/10 border border-[#E60012]/20 mb-6">

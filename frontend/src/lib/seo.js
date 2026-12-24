@@ -61,7 +61,7 @@ export const structuredData = {
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "Customer Support",
-      telephone: "+971-xxx-xxx-xxxx",
+      telephone: "+971566830847",
     },
   },
 
@@ -73,11 +73,23 @@ export const structuredData = {
     image: product.image,
     url: `${SITE_CONFIG.url}/product/${product.slug}`,
     sku: product.sku,
+    brand: { "@type": "Brand", name: "Utopic R" },
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "4.9",
+      reviewCount: "29",
+      bestRating: "5",
+      worstRating: "1",
+    },
     offers: {
       "@type": "Offer",
       price: product.price,
       priceCurrency: "AED",
       availability: product.inStock ? "InStock" : "OutOfStock",
+      areaServed: [
+        { "@type": "City", name: "Dubai" },
+        { "@type": "City", name: "Sharjah" },
+      ],
     },
   }),
 
