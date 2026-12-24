@@ -61,7 +61,7 @@ export const structuredData = {
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "Customer Support",
-      telephone: "+971566830847",
+      telephone: "+971526187729",
     },
   },
 

@@ -139,7 +139,7 @@ const HeroBanner = () => {
                 </Button>
               </Link>
               <a
-                href="https://wa.me/971566830847?text=Hi%2C%20I%20want%20to%20order%20Utopic%20R%20smart%20lock"
+                href="https://wa.me/971526187729?text=Hi%2C%20I%20want%20to%20order%20Utopic%20R%20smart%20lock"
                 target="_blank"
                 rel="noreferrer"
               >
