@@ -351,8 +351,12 @@
         },
         {
           "source": "/smart-lock-main-door",
-          "destination": "/utopicrx-mockup/smart-lock-main-door.html"
-        },
+                    "destination": "/utopicrx-mockup/smart-lock-main-door.html"
+                  },
+                  {
+                    "source": "/holiday-home-smart-lock",
+                    "destination": "/utopicrx-mockup/holiday-home-smart-lock.html"
+                  },
         {
           "source": "/404",
           "destination": "/utopicrx-mockup/404.html"
