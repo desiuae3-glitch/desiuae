@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-25T23:45:00+04:00",
+  "keyword_path": "manual",
+  "connections": {
+    "datawise": { "status": "not_connected", "detail": "No DataWise MCP tool found" },
+    "dataforseo": { "status": "not_connected", "detail": "No DataForSEO MCP tool found" },
+    "fal": { "status": "not_connected", "detail": "FAL_KEY missing" },
+    "treg": { "status": "not_connected", "detail": "No treg MCP tool found" }
+  },
+  "local": {
+    "node": {
+      "ok": true,
+      "detail": "v26.13.0",
+      "fix": "Install Node 18 or newer from nodejs.org",
+      "needed_for": "now"
+    },
+    "wrangler": {
+      "ok": false,
+      "detail": "not logged in",
+      "fix": "npx wrangler login",
+      "needed_for": "deploy"
+    },
+    "lighthouse": {
+      "ok": false,
+      "detail": "could not run",
+      "fix": "Check your internet connection, then re-run",
+      "needed_for": "build"
+    },
+    "chrome": {
+      "ok": true,
+      "detail": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "fix": "Install Google Chrome, or set CHROME_PATH",
+      "needed_for": "build"
+    },
+    "keys": {
+      "ok": false,
+      "detail": "FAL_KEY missing, RESEND_API_KEY missing",
+      "fix": "Add export FAL_KEY=... to your shell profile",
+      "needed_for": "build"
+    },
+    "design_skills": {
+      "ok": false,
+      "detail": "missing: impeccable, design-taste-frontend",
+      "fix": "/plugin marketplace add pbakaus/impeccable then install",
+      "needed_for": "build"
+    },
+    "web_guidance": {
+      "ok": true,
+      "detail": "modern-web-guidance installed",
+      "needed_for": "build"
+    }
+  }
+}

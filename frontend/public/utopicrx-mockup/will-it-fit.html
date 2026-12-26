@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://utopicrx.com/will-it-fit" />
+<title>Will Utopic R Fit My Door? | Free Compatibility Checker</title>
+<meta name="description" content="Check if Utopic R smart lock fits your UAE door in 30 seconds. Measure your euro-cylinder, enter dimensions, get instant answer. No drill, no damage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Utopic R Door Compatibility Checker",
+  "description": "Check if Utopic R smart lock fits your door in 30 seconds",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "Any",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"},
+  "provider": {"@type": "Organization", "name": "Utopic R UAE", "url": "https://utopicrx.com"}
+}</script>
+<style>
+:root{
+  --red:#E31E24;--red-d:#C41A1F;--red-deep:#8B1419;
+  --red-s:rgba(227,30,36,.12);--red-g:rgba(227,30,36,.25);
+  --black:#0a0a0a;--black2:#111;--black3:#161616;
+  --white:#fff;--w:#fff;
+  --bg:var(--black);--warm:var(--black3);--sub:var(--black2);
+  --brd:rgba(255,255,255,.1);--brd2:rgba(255,255,255,.16);
+  --tx:#fff;--tx2:rgba(255,255,255,.62);--tx3:rgba(255,255,255,.38);
+  --grn:#4ade80;--amber:#fbbf24;
+  --f:'Archivo',system-ui,sans-serif;--m:'IBM Plex Mono',monospace;
+  --r:18px;--rs:12px;
+  --s1:0 1px 4px rgba(0,0,0,.3);--s2:0 8px 28px rgba(0,0,0,.45);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--black);color:var(--tx);line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
+::selection{background:var(--red);color:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:var(--f);cursor:pointer}
+
+/* NAV */
+.nav{background:rgba(10,10,10,.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--brd);padding:0 2rem;position:sticky;top:0;z-index:100}
+.nav-inner{max-width:900px;margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-size:1.1rem;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.nav-logo span{color:var(--red)}
+.nav-back{color:var(--tx2);font-size:.8rem;font-weight:600;display:flex;align-items:center;gap:.4rem;transition:color .2s}
+.nav-back:hover{color:#fff}
+.nav-back svg{width:16px;height:16px}
+
+/* MAIN */
+.main{max-width:900px;margin:0 auto;padding:2rem 1.5rem 4rem}
+
+/* HERO */
+.hero{text-align:center;margin-bottom:2.5rem}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--red-s);border:1px solid var(--red-g);color:var(--red);font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:.4rem .9rem;border-radius:100px;margin-bottom:1rem}
+.hero-badge svg{width:14px;height:14px}
+.hero h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:900;line-height:1.1;margin-bottom:.6rem}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{color:var(--tx2);font-size:1rem;max-width:500px;margin:0 auto}
+
+/* STEPS */
+.steps{display:grid;gap:2rem;margin-bottom:2rem}
+
+.step{background:var(--black2);border:1px solid var(--brd);border-radius:var(--r);padding:1.5rem;position:relative}
+.step-num{position:absolute;top:-12px;left:1.5rem;background:var(--red);color:#fff;font-size:.7rem;font-weight:800;padding:.25rem .7rem;border-radius:100px}
+.step h2{font-size:1.1rem;font-weight:800;margin-bottom:.5rem;padding-top:.3rem}
+.step p{color:var(--tx2);font-size:.9rem;margin-bottom:1rem}
+
+/* DIAGRAM */
+.diagram{background:var(--black3);border:1px solid var(--brd);border-radius:var(--rs);padding:1.5rem;margin-bottom:1rem}
+.diagram-img{max-width:400px;margin:0 auto}
+.diagram-img svg{width:100%;height:auto}
+.diagram-label{text-align:center;margin-top:.8rem;font-size:.75rem;color:var(--tx3);font-weight:500}
+
+/* FORM */
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+@media(max-width:500px){.form-row{grid-template-columns:1fr}}
+.form-group{display:flex;flex-direction:column;gap:.4rem}
+.form-group label{font-size:.75rem;font-weight:700;color:var(--tx2);text-transform:uppercase;letter-spacing:.05em}
+.form-group input{background:var(--black);border:1.5px solid var(--brd2);border-radius:var(--rs);padding:.8rem 1rem;font-size:1.1rem;font-weight:600;color:#fff;text-align:center;transition:border-color .2s}
+.form-group input:focus{outline:none;border-color:var(--red)}
+.form-group input::placeholder{color:var(--tx3)}
+.form-hint{font-size:.7rem;color:var(--tx3);text-align:center}
+
+/* DOOR TYPE */
+.door-types{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:1rem}
+@media(max-width:600px){.door-types{grid-template-columns:1fr}}
+.door-type{background:var(--black);border:2px solid var(--brd2);border-radius:var(--rs);padding:1rem;text-align:center;cursor:pointer;transition:all .2s}
+.door-type:hover{border-color:rgba(255,255,255,.3)}
+.door-type.selected{border-color:var(--red);background:var(--red-s)}
+.door-type-icon{font-size:2rem;margin-bottom:.4rem}
+.door-type-name{font-size:.85rem;font-weight:700;margin-bottom:.2rem}
+.door-type-desc{font-size:.7rem;color:var(--tx3)}
+
+/* CHECK BTN */
+.check-btn{width:100%;background:var(--red);color:#fff;border:none;padding:1rem;border-radius:var(--rs);font-size:1rem;font-weight:700;display:flex;align-items:center;justify-content:center;gap:.5rem;transition:background .2s,transform .2s}
+.check-btn:hover{background:var(--red-d);transform:translateY(-2px)}
+.check-btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.check-btn svg{width:20px;height:20px}
+
+/* RESULT */
+.result{display:none;text-align:center;padding:2rem;border-radius:var(--r);margin-top:1.5rem}
+.result.show{display:block;animation:fadeIn .4s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.result.yes{background:linear-gradient(135deg,rgba(74,222,128,.15),rgba(74,222,128,.05));border:2px solid var(--grn)}
+.result.no{background:linear-gradient(135deg,rgba(227,30,36,.15),rgba(227,30,36,.05));border:2px solid var(--red)}
+.result.maybe{background:linear-gradient(135deg,rgba(251,191,36,.15),rgba(251,191,36,.05));border:2px solid var(--amber)}
+
+.result-icon{font-size:3rem;margin-bottom:.5rem}
+.result h3{font-size:1.4rem;font-weight:900;margin-bottom:.5rem}
+.result.yes h3{color:var(--grn)}
+.result.no h3{color:var(--red)}
+.result.maybe h3{color:var(--amber)}
+.result p{color:var(--tx2);font-size:.95rem;margin-bottom:1rem;max-width:400px;margin-left:auto;margin-right:auto}
+.result-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--red);color:#fff;padding:.8rem 1.5rem;border-radius:100px;font-weight:700;font-size:.9rem;text-decoration:none;transition:background .2s,transform .2s}
+.result-cta:hover{background:var(--red-d);transform:translateY(-2px)}
+.result-cta.wa{background:#25D366}
+.result-cta.wa:hover{background:#1EB254}
+
+/* TIPS */
+.tips{background:var(--black2);border:1px solid var(--brd);border-radius:var(--r);padding:1.5rem;margin-top:2rem}
+.tips h3{font-size:.9rem;font-weight:800;margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem}
+.tips h3 svg{width:18px;height:18px;color:var(--amber)}
+.tips ul{list-style:none;display:grid;gap:.5rem}
+.tips li{font-size:.85rem;color:var(--tx2);padding-left:1.2rem;position:relative}
+.tips li::before{content:'';position:absolute;left:0;top:.5em;width:6px;height:6px;background:var(--red);border-radius:50%}
+
+/* FAQ */
+.faq{margin-top:2rem}
+.faq h3{font-size:1rem;font-weight:800;margin-bottom:1rem}
+.faq-item{border-bottom:1px solid var(--brd);padding:.8rem 0}
+.faq-q{font-weight:700;font-size:.9rem;margin-bottom:.3rem}
+.faq-a{font-size:.85rem;color:var(--tx2)}
+
+/* FOOTER */
+.footer{text-align:center;padding:2rem;border-top:1px solid var(--brd);margin-top:3rem}
+.footer p{font-size:.8rem;color:var(--tx3)}
+.footer a{color:var(--red)}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Utopic <span>R</span></a>
+    <a href="/" class="nav-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Back to home
+    </a>
+  </div>
+</nav>
+
+<main class="main">
+  <header class="hero">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      30-second check
+    </div>
+    <h1>Will Utopic R <em>fit my door?</em></h1>
+    <p>Answer 2 quick questions to find out if your UAE door is compatible. No signup needed.</p>
+  </header>
+
+  <div class="steps">
+    <!-- STEP 1: Door Type -->
+    <section class="step" id="step1">
+      <span class="step-num">Step 1</span>
+      <h2>What type of lock does your door have?</h2>
+      <p>Look at your door and pick the closest match:</p>
+      
+      <div class="door-types">
+        <div class="door-type" data-type="euro" onclick="selectDoorType(this)">
+          <div class="door-type-icon">🔑</div>
+          <div class="door-type-name">Euro Cylinder</div>
+          <div class="door-type-desc">Oval shape, key turns to lock. Most UAE apartments.</div>
+        </div>
+        <div class="door-type" data-type="mortise" onclick="selectDoorType(this)">
+          <div class="door-type-icon">🚪</div>
+          <div class="door-type-name">Mortise Lock</div>
+          <div class="door-type-desc">Large rectangular lock in door edge. Older villas.</div>
+        </div>
+        <div class="door-type" data-type="deadbolt" onclick="selectDoorType(this)">
+          <div class="door-type-icon">🔒</div>
+          <div class="door-type-name">Deadbolt/Other</div>
+          <div class="door-type-desc">Round keyhole or digital pad. American-style locks.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2: Measurements -->
+    <section class="step" id="step2">
+      <span class="step-num">Step 2</span>
+      <h2>Measure your cylinder</h2>
+      <p>Remove your cylinder (one screw on door edge) and measure both sides:</p>
+      
+      <div class="diagram">
+        <div class="diagram-img">
+          <svg viewBox="0 0 400 120" fill="none">
+            <!-- Cylinder body -->
+            <rect x="50" y="35" width="300" height="50" rx="25" fill="#222" stroke="#444" stroke-width="2"/>
+            <!-- Center cam -->
+            <rect x="175" y="30" width="50" height="60" rx="4" fill="#333" stroke="#555" stroke-width="2"/>
+            <!-- Left side arrow -->
+            <line x1="50" y1="100" x2="175" y2="100" stroke="#E31E24" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <text x="112" y="115" fill="#E31E24" font-size="12" font-weight="700" text-anchor="middle">INSIDE (A)</text>
+            <!-- Right side arrow -->
+            <line x1="225" y1="100" x2="350" y2="100" stroke="#E31E24" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <text x="287" y="115" fill="#E31E24" font-size="12" font-weight="700" text-anchor="middle">OUTSIDE (B)</text>
+            <!-- Key icon on outside -->
+            <circle cx="320" cy="60" r="8" fill="#444"/>
+            <rect x="328" y="57" width="15" height="6" fill="#444"/>
+            <defs>
+              <marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+                <path d="M0,0 L6,3 L0,6 Z" fill="#E31E24"/>
+              </marker>
+            </defs>
+          </svg>
+        </div>
+        <div class="diagram-label">Measure from center cam to each end (in millimeters)</div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Inside (A) mm</label>
+          <input type="number" id="sideA" placeholder="e.g. 30" min="20" max="60" oninput="validateInputs()">
+        </div>
+        <div class="form-group">
+          <label>Outside (B) mm</label>
+          <input type="number" id="sideB" placeholder="e.g. 35" min="20" max="60" oninput="validateInputs()">
+        </div>
+      </div>
+      <p class="form-hint">Standard UAE sizes: 30/30, 30/35, 35/35, 30/40, 35/40</p>
+    </section>
+  </div>
+
+  <button class="check-btn" id="checkBtn" disabled onclick="checkCompatibility()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    Check Compatibility
+  </button>
+
+  <!-- RESULTS -->
+  <div class="result" id="resultYes">
+    <div class="result-icon">✅</div>
+    <h3>Yes, Utopic R fits!</h3>
+    <p>Your door has a compatible euro-cylinder. Installation takes under 5 minutes with no drilling.</p>
+    <a href="/products/utopic-r" class="result-cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      Buy Now - AED 799
+    </a>
+  </div>
+
+  <div class="result" id="resultNo">
+    <div class="result-icon">❌</div>
+    <h3>Not compatible</h3>
+    <p id="resultNoReason">Your lock type is not compatible with Utopic R.</p>
+    <a href="https://wa.me/971526187729?text=Hi%2C%20I%20checked%20the%20compatibility%20tool%20and%20my%20door%20isn%27t%20compatible.%20Can%20you%20suggest%20an%20alternative%3F" class="result-cta wa" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.137 0-4.146-.663-5.808-1.796l-.405-.27-2.968.995.995-2.968-.27-.405A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Chat for alternatives
+    </a>
+  </div>
+
+  <div class="result" id="resultMaybe">
+    <div class="result-icon">🤔</div>
+    <h3>Let's double-check</h3>
+    <p>Your measurements are unusual. Send us a photo and we'll confirm within hours.</p>
+    <a href="https://wa.me/971526187729?text=Hi%2C%20I%20used%20the%20compatibility%20tool.%20My%20cylinder%20measures%20__mm%20x%20__mm.%20Can%20you%20confirm%20Utopic%20R%20fits%3F" class="result-cta wa" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.137 0-4.146-.663-5.808-1.796l-.405-.27-2.968.995.995-2.968-.27-.405A9.935 9.935 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Send photo on WhatsApp
+    </a>
+  </div>
+
+  <!-- TIPS -->
+  <section class="tips">
+    <h3>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+      Measuring tips
+    </h3>
+    <ul>
+      <li>Measure in millimeters, not centimeters</li>
+      <li>The inside is the side facing into your apartment</li>
+      <li>Standard UAE apartments use 30/30, 30/35, or 35/35</li>
+      <li>Utopic R fits cylinders from 30/30 to 40/40</li>
+      <li>Not sure? Send a photo on WhatsApp and we'll measure for you</li>
+    </ul>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h3>Common questions</h3>
+    <div class="faq-item">
+      <div class="faq-q">What if I don't want to remove my cylinder?</div>
+      <div class="faq-a">Send us a photo of your door lock on WhatsApp. We can usually tell from the keyhole shape if it's euro-profile.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">I'm renting. Can I still install Utopic R?</div>
+      <div class="faq-a">Yes. No drilling required. Keep your original cylinder in a drawer. Swap it back when you move out in 2 minutes.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">My building has a master key system. Will it still work?</div>
+      <div class="faq-a">Utopic R comes with its own cylinder and keys. Building master keys won't work, but you can share digital access with building staff.</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Need help? <a href="https://wa.me/971526187729" target="_blank">WhatsApp us</a> or call <a href="tel:+971526187729">+971 52 618 7729</a></p>
+    <p style="margin-top:.5rem"><a href="/">Back to utopicrx.com</a></p>
+  </footer>
+</main>
+
+<script>
+let selectedDoorType = null;
+
+function selectDoorType(el) {
+  document.querySelectorAll('.door-type').forEach(d => d.classList.remove('selected'));
+  el.classList.add('selected');
+  selectedDoorType = el.dataset.type;
+  validateInputs();
+}
+
+function validateInputs() {
+  const sideA = document.getElementById('sideA').value;
+  const sideB = document.getElementById('sideB').value;
+  const btn = document.getElementById('checkBtn');
+  
+  if (selectedDoorType && sideA && sideB) {
+    btn.disabled = false;
+  } else if (selectedDoorType === 'mortise' || selectedDoorType === 'deadbolt') {
+    btn.disabled = false;
+  } else {
+    btn.disabled = true;
+  }
+}
+
+function hideResults() {
+  document.getElementById('resultYes').classList.remove('show');
+  document.getElementById('resultNo').classList.remove('show');
+  document.getElementById('resultMaybe').classList.remove('show');
+}
+
+function checkCompatibility() {
+  hideResults();
+  
+  const sideA = parseInt(document.getElementById('sideA').value) || 0;
+  const sideB = parseInt(document.getElementById('sideB').value) || 0;
+  
+  // Not euro cylinder
+  if (selectedDoorType === 'mortise') {
+    document.getElementById('resultNoReason').textContent = 
+      'Mortise locks need a different smart lock type. Utopic R only fits euro-cylinder doors.';
+    document.getElementById('resultNo').classList.add('show');
+    document.getElementById('resultNo').scrollIntoView({behavior: 'smooth', block: 'center'});
+    return;
+  }
+  
+  if (selectedDoorType === 'deadbolt') {
+    document.getElementById('resultNoReason').textContent = 
+      'Deadbolts and American-style locks are not compatible. Utopic R fits euro-cylinder doors only.';
+    document.getElementById('resultNo').classList.add('show');
+    document.getElementById('resultNo').scrollIntoView({behavior: 'smooth', block: 'center'});
+    return;
+  }
+  
+  // Euro cylinder - check dimensions
+  const total = sideA + sideB;
+  
+  // Perfect fit: 30-40 on each side, total 60-80
+  if (sideA >= 30 && sideA <= 40 && sideB >= 30 && sideB <= 40 && total >= 60 && total <= 80) {
+    document.getElementById('resultYes').classList.add('show');
+    document.getElementById('resultYes').scrollIntoView({behavior: 'smooth', block: 'center'});
+    return;
+  }
+  
+  // Close but unusual - needs verification
+  if (sideA >= 25 && sideA <= 45 && sideB >= 25 && sideB <= 45) {
+    document.getElementById('resultMaybe').classList.add('show');
+    document.getElementById('resultMaybe').scrollIntoView({behavior: 'smooth', block: 'center'});
+    return;
+  }
+  
+  // Too small or too large
+  document.getElementById('resultNoReason').textContent = 
+    'Your cylinder dimensions (' + sideA + '/' + sideB + ') are outside the standard range. Contact us to discuss options.';
+  document.getElementById('resultNo').classList.add('show');
+  document.getElementById('resultNo').scrollIntoView({behavior: 'smooth', block: 'center'});
+}
+</script>
+
+</body>
+</html>
