@@ -1,9 +1,9 @@
 {
   "checked_at": "2026-12-25T23:45:00+04:00",
-  "keyword_path": "manual",
+  "keyword_path": "dataforseo",
   "connections": {
     "datawise": { "status": "not_connected", "detail": "No DataWise MCP tool found" },
-    "dataforseo": { "status": "not_connected", "detail": "No DataForSEO MCP tool found" },
+    "dataforseo": { "status": "ok", "detail": "API connected via .env credentials" },
     "fal": { "status": "not_connected", "detail": "FAL_KEY missing" },
     "treg": { "status": "not_connected", "detail": "No treg MCP tool found" }
   },
