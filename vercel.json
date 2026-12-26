@@ -342,9 +342,21 @@
       "destination": "/utopicrx/privacy.html"
     },
     {
-      "source": "/404",
-      "destination": "/utopicrx-mockup/404.html"
-    },
+          "source": "/will-it-fit",
+          "destination": "/utopicrx-mockup/will-it-fit.html"
+        },
+        {
+          "source": "/smart-lock-glass-door",
+          "destination": "/utopicrx-mockup/smart-lock-glass-door.html"
+        },
+        {
+          "source": "/smart-lock-main-door",
+          "destination": "/utopicrx-mockup/smart-lock-main-door.html"
+        },
+        {
+          "source": "/404",
+          "destination": "/utopicrx-mockup/404.html"
+        },
     {
       "source": "/utopicrx-mockup",
       "destination": "/utopicrx-mockup/index.html"
